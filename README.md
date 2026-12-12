@@ -261,6 +261,7 @@ BTW, thanks for checking out..!!
 | [2216-delete-the-middle-node-of-a-linked-list](https://github.com/hirux06/leetcode-solutions/tree/master/2216-delete-the-middle-node-of-a-linked-list) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/hirux06/leetcode-solutions/tree/master/2271-rearrange-array-elements-by-sign) |
 | [2396-strictly-palindromic-number](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/2396-strictly-palindromic-number) |
+| [3983-subsequence-after-one-replacement](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
@@ -498,6 +499,7 @@ BTW, thanks for checking out..!!
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/3258-count-substrings-that-satisfy-k-constraint-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3983-subsequence-after-one-replacement](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Math
 |  |
 | ------- |
