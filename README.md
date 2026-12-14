@@ -181,6 +181,7 @@ BTW, thanks for checking out..!!
 | [1921-eliminate-maximum-number-of-monsters](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/1921-eliminate-maximum-number-of-monsters) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2090-k-radius-subarray-averages](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/2090-k-radius-subarray-averages) |
 | [2097-valid-arrangement-of-pairs](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
@@ -327,6 +328,7 @@ BTW, thanks for checking out..!!
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/1653-minimum-deletions-to-make-string-balanced) |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/1911-maximum-alternating-subsequence-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3229-minimum-operations-to-make-array-equal-to-target](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/3229-minimum-operations-to-make-array-equal-to-target) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/3524-find-x-value-of-array-i) |
@@ -884,6 +886,7 @@ BTW, thanks for checking out..!!
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1631-path-with-minimum-effort](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/1631-path-with-minimum-effort) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/1926-nearest-exit-from-entrance-in-maze) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
 | [2392-build-a-matrix-with-conditions](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/2392-build-a-matrix-with-conditions) |
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
