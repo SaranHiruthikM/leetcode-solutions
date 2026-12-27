@@ -519,6 +519,7 @@ BTW, thanks for checking out..!!
 | [3498-reverse-degree-of-a-string](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Math
 |  |
@@ -554,6 +555,7 @@ BTW, thanks for checking out..!!
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3886-sum-of-sortable-integers](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Tree
 |  |
 | ------- |
@@ -1024,6 +1026,7 @@ BTW, thanks for checking out..!!
 | [3498-reverse-degree-of-a-string](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
