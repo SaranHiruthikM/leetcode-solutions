@@ -286,6 +286,7 @@ BTW, thanks for checking out..!!
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/hirux06/leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0222-count-complete-tree-nodes](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/hirux06/leetcode-solutions/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [0456-132-pattern](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/0456-132-pattern) |
@@ -1469,4 +1470,8 @@ BTW, thanks for checking out..!!
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/SaranHiruthikM/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
